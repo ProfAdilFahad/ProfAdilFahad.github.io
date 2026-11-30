@@ -4,11 +4,11 @@
   "default_language": "en",
   "name": {
     "en": "Adil Fahad Alorabi",
-    "ar": "أ.د. عادل فهد العرابي"
+    "ar": "الأستاذ الدكتور عادل بن فهد العرابي الحارثي"
   },
   "honorific_name": {
     "en": "Prof. Adil Fahad Alorabi",
-    "ar": "أ.د. عادل فهد العرابي"
+    "ar": "الأستاذ الدكتور عادل بن فهد العرابي الحارثي"
   },
   "given_name": "Adil",
   "family_name": "Alorabi",
@@ -17,7 +17,9 @@
     "A. Fahad",
     "Adil Fahad Alorabi",
     "عادل فهد العرابي",
-    "Adil Fahad Alharthi"
+    "Adil Fahad Alharthi",
+    "عادل بن فهد العرابي الحارثي",
+    "عادل فهد الحارثي"
   ],
   "publication_name_aliases": [
     "Adil Fahad",
