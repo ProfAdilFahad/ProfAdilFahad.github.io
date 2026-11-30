@@ -1,5 +1,23 @@
 {
   "_comment": "One entry per publication. Bibliographic details verified against Crossref (November 2026). See README.md › Adding a publication. Required: title, authors, year, type, venue. type = journal | conference | chapter | book | other. areas = ids from profile.json research_interests.",
+  "_excluded_comment": "Titles listed here are never imported by tools/import_bibtex.py (retracted, misattributed or junk Google Scholar records).",
+  "excluded_titles": [
+    "Enhancing security in smart healthcare systems: Using intelligent edge computing with a novel Salp Swarm Optimization and radial basis neural network algorithm",
+    "Latent dirichlet allocation",
+    "Publications for Albert Zomaya",
+    "Big Data Forecasting Using Evolving Multi-layer Perceptron Gold Price Case Study",
+    "SCADA Data-Driven Anomaly Detection",
+    "Efficient k-Nearest Neighbour Approach Based on Various-Widths Clustering",
+    "SCADA-Based Security Testbed",
+    "Threshold Password-Authenticated Secret Sharing Protocols",
+    "A Global anomaly threshold to unsupervised detection"
+  ],
+  "excluded_title_prefixes": [
+    "RETRACTED",
+    "Exploring the Usefulness of Light Field Cameras",
+    "Honorary Chair",
+    "Towards an Unsupervised Feature Selection Method for Effective Dynamic"
+  ],
   "publications": [
     {
       "slug": "survey-clustering-algorithms-big-data-2014",

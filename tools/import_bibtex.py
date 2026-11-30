@@ -106,11 +106,17 @@ def main():
     data = json.loads(PUBS_FILE.read_text(encoding="utf-8"))
     have_doi = {p.get("doi", "").lower() for p in data["publications"] if p.get("doi")}
     have_title = {norm(p["title"]) for p in data["publications"]}
+    excluded = {norm(t) for t in data.get("excluded_titles", [])}
+    excluded_prefixes = [norm(t) for t in data.get("excluded_title_prefixes", [])]
     added = []
     for kind, fields in parse_bibtex(text):
         p = to_pub(kind, fields)
         if not p["title"] or not p["authors"] or not p["year"] or not p["venue"]:
             print(f"skip (incomplete): {p['title'] or fields}")
+            continue
+        t = norm(p["title"])
+        if t in excluded or any(t.startswith(x) for x in excluded_prefixes) or "retracted" in t[:12]:
+            print(f"skip (excluded list): {p['title'][:90]}")
             continue
         if (p["doi"] and p["doi"].lower() in have_doi) or norm(p["title"]) in have_title:
             print(f"skip (already listed): {p['title']}")

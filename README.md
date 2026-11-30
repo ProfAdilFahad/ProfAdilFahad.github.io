@@ -145,6 +145,10 @@ python tools/import_bibtex.py citations.bib --write   # add the new ones
 Then add the DOI, publisher URL and research areas to each imported entry (Scholar exports omit them).
 Do not scrape Google Scholar automatically. Use exports only.
 
+Records you never want on the site (retracted papers, misattributed or junk Scholar records) are listed in
+`excluded_titles` / `excluded_title_prefixes` at the top of `content/publications.json`. The importer always skips
+them, and any title starting with "RETRACTED" is skipped automatically.
+
 **PDFs:** upload a PDF only if the publisher's policy or licence allows it (author accepted manuscript,
 open access). Use text-based (searchable) PDFs whose first page shows the title and authors. The PDF
 link and `citation_pdf_url` are added only when the file exists.
