@@ -83,3 +83,13 @@ server. GitHub Pages serves gzip/brotli with caching, so production scores shoul
 - [ ] Rich Results Test / Schema validator on the live home page and one paper page.
 - [ ] Search Console and Bing setup, plus Google Scholar homepage link ([LAUNCH-CHECKLIST.md](LAUNCH-CHECKLIST.md)).
 - [ ] Quick manual check on a real iPhone and Android phone.
+
+## 6. Live site verification — https://profadilfahad.github.io (30 Nov 2026)
+
+- Deployed via GitHub Actions ("Build and deploy website" ✅). Pages source = GitHub Actions.
+- All pages return 200; unknown URLs return the custom 404 page (HTTP 404).
+- `http://` redirects to `https://` (301). HTTPS is active.
+- `sitemap.xml` lists 30 URLs on `https://profadilfahad.github.io/`; `robots.txt` references it.
+- Browser test against the live site: **538/538 checks passed** (7 devices × JavaScript on/off).
+- Lighthouse on the live site (mobile): `/` 98 · `/ar/` 100 · `/publications/` 100 performance;
+  100 accessibility, 100 best practices, 100 SEO on all three; LCP 1.0–1.3 s.
