@@ -35,7 +35,7 @@
 - [ ] URL Submission للصفحة الرئيسية وصفحة الأبحاث.
 
 ## د. Google Scholar والحسابات العلمية
-- [ ] افتح ملفك في Google Scholar (`https://scholar.google.com/citations?user=0_lpixgAAAAJ`) وتأكد أنه
+- [ ] افتح ملفك في Google Scholar (`https://scholar.google.com/citations?user=0_1pixgAAAAJ`) وتأكد أنه
       ملفك وأن الرابط يعمل. **لم يتمكن المطوّر من التحقق آليًا** لأن Google Scholar لا يسمح بالطلبات الآلية.
 - [ ] Edit profile (أيقونة القلم) → **Homepage** → `https://profadilfahad.github.io/` → Save.
 - [ ] أرسل روابط الحسابات الأخرى عند توفرها إلى `content/site.json → profiles`
