@@ -1,6 +1,6 @@
 {
   "_comment": "Global site settings. base_url is overridden automatically by GitHub Actions (SITE_URL) when deploying.",
-  "base_url": "https://USERNAME.github.io",
+  "base_url": "https://profadilfahad.github.io",
   "default_language": "en",
 
   "name": { "en": "Adil Fahad Alorabi", "ar": "عادل فهد العرابي" },

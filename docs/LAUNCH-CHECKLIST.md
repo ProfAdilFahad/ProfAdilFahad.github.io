@@ -4,15 +4,15 @@
 لأنها تتطلب تسجيل الدخول وإثبات الملكية. استبدل `USERNAME` باسم حسابك في GitHub.
 
 ## أ. النشر على GitHub Pages
-- [ ] إنشاء مستودع عام باسم `USERNAME.github.io` ورفع ملفات المشروع (انظر README › 3).
+- [ ] إنشاء مستودع عام باسم `ProfAdilFahad.github.io` ورفع ملفات المشروع (انظر README › 3).
 - [ ] Settings → Pages → Source = **GitHub Actions**.
 - [ ] نجاح workflow «Build and deploy website» في تبويب Actions (العلامة الخضراء).
 - [ ] تفعيل **Enforce HTTPS**.
-- [ ] فتح `https://USERNAME.github.io/` و`https://USERNAME.github.io/ar/` والتأكد من ظهور الصورة والشعار وعمل زر اللغة.
-- [ ] فتح `https://USERNAME.github.io/sitemap.xml` و`/robots.txt`.
+- [ ] فتح `https://profadilfahad.github.io/` و`https://profadilfahad.github.io/ar/` والتأكد من ظهور الصورة والشعار وعمل زر اللغة.
+- [ ] فتح `https://profadilfahad.github.io/sitemap.xml` و`/robots.txt`.
 
 ## ب. Google Search Console — https://search.google.com/search-console
-1. [ ] Add property → **URL prefix** → `https://USERNAME.github.io/`.
+1. [ ] Add property → **URL prefix** → `https://profadilfahad.github.io/`.
 2. [ ] إثبات الملكية بإحدى طريقتين:
    - **HTML tag:** انسخ قيمة `content` فقط وضعها في `content/site.json → verification.google`، ثم انتظر انتهاء البناء واضغط Verify.
    - **HTML file:** ضع الملف `googleXXXX.html` في `content/verification/`، ثم انتظر انتهاء البناء واضغط Verify.
@@ -31,13 +31,13 @@
 ## ج. Bing Webmaster Tools — https://www.bing.com/webmasters
 - [ ] **Import from Google Search Console** (الأسرع)، أو أضف الموقع يدويًا وأثبت ملكيته عبر:
   وسم `msvalidate.01` في `content/site.json → verification.bing`، أو ملف `BingSiteAuth.xml` في `content/verification/`.
-- [ ] Sitemaps → Submit `https://USERNAME.github.io/sitemap.xml`.
+- [ ] Sitemaps → Submit `https://profadilfahad.github.io/sitemap.xml`.
 - [ ] URL Submission للصفحة الرئيسية وصفحة الأبحاث.
 
 ## د. Google Scholar والحسابات العلمية
 - [ ] افتح ملفك في Google Scholar (`https://scholar.google.com/citations?user=0_lpixgAAAAJ`) وتأكد أنه
       ملفك وأن الرابط يعمل. **لم يتمكن المطوّر من التحقق آليًا** لأن Google Scholar لا يسمح بالطلبات الآلية.
-- [ ] Edit profile (أيقونة القلم) → **Homepage** → `https://USERNAME.github.io/` → Save.
+- [ ] Edit profile (أيقونة القلم) → **Homepage** → `https://profadilfahad.github.io/` → Save.
 - [ ] أرسل روابط الحسابات الأخرى عند توفرها إلى `content/site.json → profiles`
       (ORCID، Scopus Author ID، Web of Science ResearcherID، dblp، GitHub، الصفحة الجامعية).
 - [ ] في ORCID وResearchGate وصفحة الجامعة أضف رابط الموقع في خانة Website، فهذه روابط خلفية موثوقة تساعد في الفهرسة.
