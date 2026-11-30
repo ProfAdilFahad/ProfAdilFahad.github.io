@@ -676,6 +676,8 @@ def render(lang, path, key, title, description, body, crumbs=None, ld=None, og_t
         f'<link rel="apple-touch-icon" href="{e(asset("assets/images/apple-touch-icon.png"))}">',
         f'<link rel="manifest" href="{e(asset("site.webmanifest"))}">',
         f'<link rel="stylesheet" href="{e(asset("assets/css/style.css"))}?v={CSS_V}">',
+        (f'<link rel="preload" href="{e(asset("assets/fonts/tajawal-arabic-400.woff2"))}" as="font" type="font/woff2" crossorigin>'
+         if lang == "ar" else ""),
         "<script>document.documentElement.classList.add('js')</script>",
         f'<script src="{e(asset("assets/js/main.js"))}?v={JS_V}" defer></script>',
     ]

@@ -196,9 +196,10 @@ the site URL in the *Homepage* field of your Google Scholar profile.
 
 ## 6. Fonts, security and privacy
 
-- Arabic text uses **Andalus** when it is installed on the visitor's device (Windows). Other devices
-  fall back to Traditional Arabic, Geeza Pro (Apple), Noto Naskh Arabic (Android) or Tahoma. English uses
-  Century Gothic with Avenir Next / Segoe UI / Arial fallbacks. No font files are shipped, so there is no font-licence issue.
+- Arabic text uses **Tajawal** (designed by Boutros Fonts), self-hosted from `assets/fonts/` under the
+  SIL Open Font License 1.1 (`assets/fonts/Tajawal-OFL.txt`), so it looks the same on every device. English uses
+  Century Gothic with Avenir Next / Segoe UI / Arial fallbacks (system fonts, no files shipped).
+  Proprietary fonts (for example a news channel's corporate font) must not be copied into the site.
 - No passwords, API keys or tracking scripts are in the repository. All resources load over HTTPS.
 - Never commit private documents. Everything in this repository is public.
 
