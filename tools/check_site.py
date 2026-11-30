@@ -88,7 +88,8 @@ def main():
     if "Sitemap:" not in robots or "Disallow: /\n" in robots:
         errors.append("robots.txt must allow crawling and reference the sitemap")
 
-    html_files = sorted(OUT.rglob("*.html"))
+    verification = {f.name for f in (ROOT / "content" / "verification").glob("*")} if (ROOT / "content" / "verification").is_dir() else set()
+    html_files = sorted(f for f in OUT.rglob("*.html") if not (f.parent == OUT and f.name in verification))
     titles, descs, externals = {}, {}, set()
     canon_set = set()
     for f in html_files:
