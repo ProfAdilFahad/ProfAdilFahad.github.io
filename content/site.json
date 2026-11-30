@@ -109,14 +109,14 @@
         }
       },
       {
-        "value": "2,789",
+        "value": "2,834",
         "label": {
           "en": "Citations",
           "ar": "استشهادًا"
         }
       },
       {
-        "value": "18",
+        "value": "19",
         "label": {
           "en": "h-index",
           "ar": "مؤشر h"
@@ -131,8 +131,8 @@
       }
     ],
     "note": {
-      "en": "Source: CV / Google Scholar snapshot, September 2026; not live metrics.",
-      "ar": "المؤشرات وفق السيرة الذاتية وGoogle Scholar، سبتمبر 2026؛ ليست بيانات لحظية."
+      "en": "Source: Google Scholar, December 2026; not live metrics.",
+      "ar": "المؤشرات وفق Google Scholar، ديسمبر 2026؛ ليست بيانات لحظية."
     }
   },
   "cv_pdf": {
