@@ -145,7 +145,9 @@ async function pagesFromSitemap() {
   const firstYear = await page.$eval('#pub-list .publication:not([hidden]) .pub-venue', el => el.textContent.slice(-4));
   checks += 4;
   console.log(`Publication filter: total=${total}, title~SCADA=${scada}, venue~IEEE=${ieee}, area=ai-ml=${ai}, oldest-first first year=${firstYear}`);
-  if (!(scada === 2 && ieee === 2 && ai === 2 && firstYear === '2014')) failures.push('publication filters returned unexpected counts');
+  const years = await page.$$eval('#pub-list .publication:not([hidden])', l => l.map(x => x.getAttribute('data-date')));
+  const ascending = years.every((y, i) => i === 0 || years[i - 1] <= y);
+  if (!(total > 0 && scada > 0 && scada < total && ieee > 0 && ieee < total && ai > 0 && ai < total && ascending)) failures.push('publication filters returned unexpected results');
 
   await browser.close();
   console.log(`Browser: ${exe}`);

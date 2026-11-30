@@ -5,7 +5,16 @@
       "slug": "survey-clustering-algorithms-big-data-2014",
       "type": "journal",
       "title": "A Survey of Clustering Algorithms for Big Data: Taxonomy and Empirical Analysis",
-      "authors": ["Adil Fahad", "Najlaa Alshatri", "Zahir Tari", "Abdullah Alamri", "Ibrahim Khalil", "Albert Y. Zomaya", "Sebti Foufou", "Abdelaziz Bouras"],
+      "authors": [
+        "Adil Fahad",
+        "Najlaa Alshatri",
+        "Zahir Tari",
+        "Abdullah Alamri",
+        "Ibrahim Khalil",
+        "Albert Y. Zomaya",
+        "Sebti Foufou",
+        "Abdelaziz Bouras"
+      ],
       "year": 2014,
       "date": "2014-09",
       "venue": "IEEE Transactions on Emerging Topics in Computing",
@@ -18,9 +27,14 @@
       "abstract": "",
       "abstract_source": "",
       "keywords": [],
-      "areas": ["data-science"],
+      "areas": [
+        "data-science"
+      ],
       "selected": true,
-      "citations": { "count": 1456, "as_of": "Sep 2026" },
+      "citations": {
+        "count": 1456,
+        "as_of": "Sep 2026"
+      },
       "pdf": "",
       "dataset": "",
       "code": ""
@@ -29,7 +43,13 @@
       "slug": "unsupervised-anomaly-detection-integrity-attacks-scada-2014",
       "type": "journal",
       "title": "An Unsupervised Anomaly-Based Detection Approach for Integrity Attacks on SCADA Systems",
-      "authors": ["Abdulmohsen Almalawi", "Xinghuo Yu", "Zahir Tari", "Adil Fahad", "Ibrahim Khalil"],
+      "authors": [
+        "Abdulmohsen Almalawi",
+        "Xinghuo Yu",
+        "Zahir Tari",
+        "Adil Fahad",
+        "Ibrahim Khalil"
+      ],
       "year": 2014,
       "date": "2014-10",
       "venue": "Computers & Security",
@@ -42,9 +62,15 @@
       "abstract": "",
       "abstract_source": "",
       "keywords": [],
-      "areas": ["cybersecurity-ics", "ai-ml"],
+      "areas": [
+        "cybersecurity-ics",
+        "ai-ml"
+      ],
       "selected": true,
-      "citations": { "count": 167, "as_of": "Sep 2026" },
+      "citations": {
+        "count": 167,
+        "as_of": "Sep 2026"
+      },
       "pdf": "",
       "dataset": "",
       "code": ""
@@ -53,7 +79,13 @@
       "slug": "deep-learning-sentiment-analysis-ecommerce-reviews-2022",
       "type": "journal",
       "title": "Developing an Intelligent System with Deep Learning Algorithms for Sentiment Analysis of E-Commerce Product Reviews",
-      "authors": ["Mohammad Eid Alzahrani", "Theyazn H. H. Aldhyani", "Saleh Nagi Alsubari", "Maha M. Althobaiti", "Adil Fahad"],
+      "authors": [
+        "Mohammad Eid Alzahrani",
+        "Theyazn H. H. Aldhyani",
+        "Saleh Nagi Alsubari",
+        "Maha M. Althobaiti",
+        "Adil Fahad"
+      ],
       "year": 2022,
       "date": "2022-05-28",
       "venue": "Computational Intelligence and Neuroscience",
@@ -67,9 +99,15 @@
       "abstract": "Most consumers rely on online reviews when deciding to purchase e-commerce services or products. Unfortunately, the main problem of these reviews, which is not completely tackled, is the existence of deceptive reviews. The novelty of the proposed system is the application of opinion mining on consumers’ reviews to help businesses and organizations continually improve their market strategies and obtain an in-depth analysis of the consumers’ opinions regarding their products and brands. In this paper, the long short-term memory (LSTM) and deep learning convolutional neural network integrated with LSTM (CNN-LSTM) models were used for sentiment analysis of reviews in the e-commerce domain. The system was tested and evaluated by using real-time data that included reviews of cameras, laptops, mobile phones, tablets, televisions, and video surveillance products from the Amazon website. Data preprocessing steps, such as lowercase processing, stopword removal, punctuation removal, and tokenization, were used for data cleaning. The clean data were processed with the LSTM and CNN-LSTM models for the detection and classification of the consumers’ sentiment into positive or negative. The LSTM and CNN-LSTM algorithms achieved an accuracy of 94% and 91%, respectively. We conclude that the deep learning techniques applied here provide optimal results for the classification of the customers’ sentiment toward the products.",
       "abstract_source": "Open access article published under the Creative Commons Attribution 4.0 License (CC BY 4.0).",
       "keywords": [],
-      "areas": ["ai-ml", "data-science"],
+      "areas": [
+        "ai-ml",
+        "data-science"
+      ],
       "selected": true,
-      "citations": { "count": 142, "as_of": "Sep 2026" },
+      "citations": {
+        "count": 142,
+        "as_of": "Sep 2026"
+      },
       "pdf": "",
       "dataset": "",
       "code": ""
@@ -78,7 +116,14 @@
       "slug": "data-driven-clustering-detect-attacks-scada-2016",
       "type": "journal",
       "title": "An Efficient Data-Driven Clustering Technique to Detect Attacks in SCADA Systems",
-      "authors": ["Abdulmohsen Almalawi", "Adil Fahad", "Zahir Tari", "Abdullah Alamri", "Rayed AlGhamdi", "Albert Y. Zomaya"],
+      "authors": [
+        "Abdulmohsen Almalawi",
+        "Adil Fahad",
+        "Zahir Tari",
+        "Abdullah Alamri",
+        "Rayed AlGhamdi",
+        "Albert Y. Zomaya"
+      ],
       "year": 2016,
       "date": "2016-05",
       "venue": "IEEE Transactions on Information Forensics and Security",
@@ -91,9 +136,15 @@
       "abstract": "",
       "abstract_source": "",
       "keywords": [],
-      "areas": ["cybersecurity-ics", "data-science"],
+      "areas": [
+        "cybersecurity-ics",
+        "data-science"
+      ],
       "selected": true,
-      "citations": { "count": 123, "as_of": "Sep 2026" },
+      "citations": {
+        "count": 123,
+        "as_of": "Sep 2026"
+      },
       "pdf": "",
       "dataset": "",
       "code": ""
@@ -102,7 +153,13 @@
       "slug": "scalable-feature-selection-internet-traffic-classification-2013",
       "type": "journal",
       "title": "Toward an Efficient and Scalable Feature Selection Approach for Internet Traffic Classification",
-      "authors": ["Adil Fahad", "Zahir Tari", "Ibrahim Khalil", "Ibrahim Habib", "Hussein Alnuweiri"],
+      "authors": [
+        "Adil Fahad",
+        "Zahir Tari",
+        "Ibrahim Khalil",
+        "Ibrahim Habib",
+        "Hussein Alnuweiri"
+      ],
       "year": 2013,
       "date": "2013-06",
       "venue": "Computer Networks",
@@ -115,9 +172,938 @@
       "abstract": "",
       "abstract_source": "",
       "keywords": [],
-      "areas": ["data-science", "cybersecurity-ics"],
+      "areas": [
+        "data-science",
+        "cybersecurity-ics"
+      ],
       "selected": true,
-      "citations": { "count": 117, "as_of": "Sep 2026" },
+      "citations": {
+        "count": 117,
+        "as_of": "Sep 2026"
+      },
+      "pdf": "",
+      "dataset": "",
+      "code": ""
+    },
+    {
+      "type": "chapter",
+      "title": "Smart Real-Time Internet-of-Things Network Monitoring System",
+      "authors": [
+        "Adil Fahad Alharthi",
+        "Mohammed Yahya Alzahrani",
+        "Ismat Aldmour",
+        "Deris Stiawan",
+        "Muhammad Fermi Pasha",
+        "Rahmat Budiarto"
+      ],
+      "year": 2018,
+      "date": "2018",
+      "venue": "Powering the Internet of Things With 5G Networks",
+      "volume": "",
+      "issue": "",
+      "pages": "202-225",
+      "publisher": "IGI Global",
+      "doi": "10.4018/978-1-5225-2799-2.ch008",
+      "url": "https://services.igi-global.com/resolvedoi/resolve.aspx?doi=10.4018/978-1-5225-2799-2.ch008",
+      "abstract": "",
+      "abstract_source": "",
+      "keywords": [],
+      "areas": [
+        "iot-edge",
+        "data-science"
+      ],
+      "selected": false,
+      "pdf": "",
+      "dataset": "",
+      "code": ""
+    },
+    {
+      "type": "conference",
+      "title": "Big data forecasting using evolving multi-layer perceptron",
+      "authors": [
+        "Romi Fadillah Rahmat",
+        "Alvin Rizki",
+        "Adil Fahad Alharthi",
+        "Rahmat Budiarto"
+      ],
+      "year": 2016,
+      "date": "2016-11",
+      "venue": "2016 4th Saudi International Conference on Information Technology (Big Data Analysis) (KACSTIT)",
+      "volume": "",
+      "issue": "",
+      "pages": "1-5",
+      "publisher": "IEEE",
+      "doi": "10.1109/kacstit.2016.7756069",
+      "url": "https://ieeexplore.ieee.org/document/7756069/",
+      "abstract": "",
+      "abstract_source": "",
+      "keywords": [],
+      "areas": [
+        "ai-ml",
+        "data-science"
+      ],
+      "selected": false,
+      "pdf": "",
+      "dataset": "",
+      "code": ""
+    },
+    {
+      "type": "journal",
+      "title": "Arithmetic optimization algorithm with deep learning enabled airborne particle-bound metals size prediction model",
+      "authors": [
+        "Abdulmohsen Almalawi",
+        "Asif Irshad Khan",
+        "Fawaz Alsolami",
+        "Ali Alkhathlan",
+        "Adil Fahad",
+        "Kashif Irshad",
+        "Ahmed S. Alfakeeh",
+        "Sana Qaiyum"
+      ],
+      "year": 2022,
+      "date": "2022-09",
+      "venue": "Chemosphere",
+      "volume": "303",
+      "issue": "",
+      "pages": "",
+      "publisher": "Elsevier",
+      "doi": "10.1016/j.chemosphere.2022.134960",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0045653522014539",
+      "article_number": "134960",
+      "abstract": "",
+      "abstract_source": "",
+      "keywords": [],
+      "areas": [
+        "ai-ml"
+      ],
+      "selected": false,
+      "pdf": "",
+      "dataset": "",
+      "code": ""
+    },
+    {
+      "type": "journal",
+      "title": "Automated Brain Hemorrhage Classification and Volume Analysis",
+      "authors": [
+        "Maryam Wardah",
+        "Muhammad Mateen",
+        "Tauqeer Safdar Malik",
+        "Mohammad Eid Alzahrani",
+        "Adil Fahad",
+        "Abdulmohsen Almalawi",
+        "Rizwan Ali Naqvi"
+      ],
+      "year": 2023,
+      "date": "2023",
+      "venue": "Computers, Materials & Continua",
+      "volume": "75",
+      "issue": "1",
+      "pages": "2283-2299",
+      "publisher": "Tech Science Press",
+      "doi": "10.32604/cmc.2023.030706",
+      "url": "https://www.techscience.com/cmc/v75n1/51424",
+      "abstract": "",
+      "abstract_source": "",
+      "keywords": [],
+      "areas": [
+        "ai-ml"
+      ],
+      "selected": false,
+      "pdf": "",
+      "dataset": "",
+      "code": ""
+    },
+    {
+      "type": "journal",
+      "title": "SemTra: A semi-supervised approach to traffic flow labeling with minimal human effort",
+      "authors": [
+        "Adil Fahad",
+        "Abdulmohsen Almalawi",
+        "Zahir Tari",
+        "Kurayman Alharthi",
+        "Fawaz S. Al Qahtani",
+        "Mohamed Cheriet"
+      ],
+      "year": 2019,
+      "date": "2019-07",
+      "venue": "Pattern Recognition",
+      "volume": "91",
+      "issue": "",
+      "pages": "1-12",
+      "publisher": "Elsevier",
+      "doi": "10.1016/j.patcog.2019.02.001",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0031320319300652",
+      "abstract": "",
+      "abstract_source": "",
+      "keywords": [],
+      "areas": [
+        "data-science",
+        "ai-ml"
+      ],
+      "selected": false,
+      "pdf": "",
+      "dataset": "",
+      "code": ""
+    },
+    {
+      "type": "journal",
+      "title": "A Taxonomy of Supervised Learning for IDSs in SCADA Environments",
+      "authors": [
+        "Jakapan Suaboot",
+        "Adil Fahad",
+        "Zahir Tari",
+        "John Grundy",
+        "Abdun Naser Mahmood",
+        "Abdulmohsen Almalawi",
+        "Albert Y. Zomaya",
+        "Khalil Drira"
+      ],
+      "year": 2021,
+      "date": "2021-03-31",
+      "venue": "ACM Computing Surveys",
+      "volume": "53",
+      "issue": "2",
+      "pages": "1-37",
+      "publisher": "ACM",
+      "doi": "10.1145/3379499",
+      "url": "https://dl.acm.org/doi/10.1145/3379499",
+      "abstract": "",
+      "abstract_source": "",
+      "keywords": [],
+      "areas": [
+        "cybersecurity-ics",
+        "ai-ml"
+      ],
+      "selected": false,
+      "pdf": "",
+      "dataset": "",
+      "code": ""
+    },
+    {
+      "type": "journal",
+      "title": "Hybrid Cybersecurity for Asymmetric Threats: Intrusion Detection and SCADA System Protection Innovations",
+      "authors": [
+        "Abdulmohsen Almalawi",
+        "Shabbir Hassan",
+        "Adil Fahad",
+        "Arshad Iqbal",
+        "Asif Irshad Khan"
+      ],
+      "year": 2025,
+      "date": "2025-04-18",
+      "venue": "Symmetry",
+      "volume": "17",
+      "issue": "4",
+      "pages": "",
+      "publisher": "MDPI",
+      "doi": "10.3390/sym17040616",
+      "url": "https://www.mdpi.com/2073-8994/17/4/616",
+      "article_number": "616",
+      "abstract": "Supervisory control and data acquisition (SCADA) systems are vulnerable to cyberattacks; hence, cybersecurity is a major concern. Hybrid methodologies using advanced machine learning (ML) may increase intrusion detection and system security. The intrusion detection algorithms have little adaptability, high false-positive rates for novel threats, and restricted feature extraction. SCADA systems are subject to sophisticated attacks. This study’s hybrid autoencoder-hybrid ResNet–long short-term memory (LSTM) (HAE–HRL) architecture includes deep feature extraction, anomaly detection, and sequential analysis. This framework uses these three methods to improve threat detection. AI can scan massive amounts of data and find patterns humans and traditional systems miss. The hybrid approach gives defenders an unequal edge. Autoencoders identify anomalies, convolutional neural networks (CNNs) extract features, and hybrid ResNet–LSTM learns temporal patterns. Cyber risks are correctly classified using this method. With SCADA security and intrusion detection, the model may considerably enhance network abnormality and hostile activity detection. According to experimental tests, HAE–HRL reduces false positives and improves detection accuracy, making it a robust cybersecurity solution.",
+      "abstract_source": "Open access article published under a Creative Commons licence (https://creativecommons.org/licenses/by/4.0/).",
+      "keywords": [],
+      "areas": [
+        "cybersecurity-ics"
+      ],
+      "selected": false,
+      "pdf": "",
+      "dataset": "",
+      "code": ""
+    },
+    {
+      "type": "journal",
+      "title": "Hybrid Supervised Machine Learning-based Intrusion Detection System of Internet of Things",
+      "authors": [
+        "Mohamed Abdullah Shenify",
+        "Amjad Saeed Alghamdi",
+        "Adil Fahad Alharthi"
+      ],
+      "year": 2024,
+      "venue": "International Journal of Advances in Soft Computing and Its Applications",
+      "volume": "16",
+      "issue": "2",
+      "pages": "68",
+      "publisher": "",
+      "doi": "",
+      "url": "",
+      "abstract": "",
+      "abstract_source": "",
+      "keywords": [],
+      "areas": [
+        "iot-edge",
+        "cybersecurity-ics",
+        "ai-ml"
+      ],
+      "selected": false,
+      "pdf": "",
+      "dataset": "",
+      "code": "",
+      "date": "2024"
+    },
+    {
+      "type": "journal",
+      "title": "Add-On Anomaly Threshold Technique for Improving Unsupervised Intrusion Detection on SCADA Data",
+      "authors": [
+        "Abdulmohsen Almalawi",
+        "Adil Fahad",
+        "Zahir Tari",
+        "Asif Irshad Khan",
+        "Nouf Alzahrani",
+        "Sheikh Tahir Bakhsh",
+        "Madini O. Alassafi",
+        "Abdulrahman Alshdadi",
+        "Sana Qaiyum"
+      ],
+      "year": 2020,
+      "date": "2020-06-18",
+      "venue": "Electronics",
+      "volume": "9",
+      "issue": "6",
+      "pages": "",
+      "publisher": "MDPI",
+      "doi": "10.3390/electronics9061017",
+      "url": "https://www.mdpi.com/2079-9292/9/6/1017",
+      "article_number": "1017",
+      "abstract": "Supervisory control and data acquisition (SCADA) systems monitor and supervise our daily infrastructure systems and industrial processes. Hence, the security of the information systems of critical infrastructures cannot be overstated. The effectiveness of unsupervised anomaly detection approaches is sensitive to parameter choices, especially when the boundaries between normal and abnormal behaviours are not clearly distinguishable. Therefore, the current approach in detecting anomaly for SCADA is based on the assumptions by which anomalies are defined; these assumptions are controlled by a parameter choice. This paper proposes an add-on anomaly threshold technique to identify the observations whose anomaly scores are extreme and significantly deviate from others, and then such observations are assumed to be ”abnormal”. The observations whose anomaly scores are significantly distant from ”abnormal” ones will be assumed as ”normal”. Then, the ensemble-based supervised learning is proposed to find a global and efficient anomaly threshold using the information of both ”normal”/”abnormal” behaviours. The proposed technique can be used for any unsupervised anomaly detection approach to mitigate the sensitivity of such parameters and improve the performance of the SCADA unsupervised anomaly detection approaches. Experimental results confirm that the proposed technique achieved a significant improvement compared to the state-of-the-art of two unsupervised anomaly detection algorithms.",
+      "abstract_source": "Open access article published under a Creative Commons licence (https://creativecommons.org/licenses/by/4.0/).",
+      "keywords": [],
+      "areas": [
+        "cybersecurity-ics"
+      ],
+      "selected": false,
+      "pdf": "",
+      "dataset": "",
+      "code": ""
+    },
+    {
+      "type": "journal",
+      "title": "PPFSCADA: Privacy preserving framework for SCADA data publishing",
+      "authors": [
+        "Adil Fahad",
+        "Zahir Tari",
+        "Abdulmohsen Almalawi",
+        "Andrzej Goscinski",
+        "Ibrahim Khalil",
+        "Abdun Mahmood"
+      ],
+      "year": 2014,
+      "date": "2014-07",
+      "venue": "Future Generation Computer Systems",
+      "volume": "37",
+      "issue": "",
+      "pages": "496-511",
+      "publisher": "Elsevier",
+      "doi": "10.1016/j.future.2014.03.002",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0167739X14000478",
+      "abstract": "",
+      "abstract_source": "",
+      "keywords": [],
+      "areas": [
+        "cybersecurity-ics",
+        "cloud-privacy"
+      ],
+      "selected": false,
+      "pdf": "",
+      "dataset": "",
+      "code": ""
+    },
+    {
+      "type": "journal",
+      "title": "Toward an Efficient Automatic Self-Augmentation Labeling Tool for Intrusion Detection Based on a Semi-Supervised Approach",
+      "authors": [
+        "Basmah Alsulami",
+        "Abdulmohsen Almalawi",
+        "Adil Fahad"
+      ],
+      "year": 2022,
+      "date": "2022-07-17",
+      "venue": "Applied Sciences",
+      "volume": "12",
+      "issue": "14",
+      "pages": "",
+      "publisher": "MDPI",
+      "doi": "10.3390/app12147189",
+      "url": "https://www.mdpi.com/2076-3417/12/14/7189",
+      "article_number": "7189",
+      "abstract": "Intrusion detection systems (IDSs) based on machine learning algorithms represent a key component for securing computer networks, where normal and abnormal behaviours of network traffic are automatically learned with no or limited domain experts’ interference. Most of existing IDS approaches rely on labeled predefined classes which require domain experts to efficiently and accurately identify anomalies and threats. However, it is very hard to acquire reliable, up-to-date, and sufficient labeled data for an efficient traffic intrusion detection model. To address such an issue, this paper aims to develop a novel self-automatic labeling intrusion detection approach (called SAL) which utilises only small labeled network traffic data to potentially detect most types of attacks including zero-day attacks. In particular, the proposed SAL approach has three phases including: (i) an ensemble-based decision-making phase to address the limitations of a single classifier by relying on the predictions of multi-classifiers, (ii) a function agreement phase to assign the class label based on an adaptive confidence threshold to unlabeled observations, and (iii) an augmentation labeling phase to maximise the accuracy and the efficiency of the intrusion detection systems in a classifier model and to detect new attacks and anomalies by utilising a hybrid voting-based ensemble learning approach. Experimental results on available network traffic data sets demonstrate that the proposed SAL approach achieves high performance in comparison to two well-known baseline IDSs based on machine learning algorithms.",
+      "abstract_source": "Open access article published under a Creative Commons licence (https://creativecommons.org/licenses/by/4.0/).",
+      "keywords": [],
+      "areas": [
+        "cybersecurity-ics",
+        "ai-ml"
+      ],
+      "selected": false,
+      "pdf": "",
+      "dataset": "",
+      "code": ""
+    },
+    {
+      "type": "book",
+      "title": "SCADA Security: Machine Learning Concepts for Intrusion Detection and Prevention",
+      "authors": [
+        "Abdulmohsen Almalawi",
+        "Zahir Tari",
+        "Adil Fahad",
+        "Xun Yi"
+      ],
+      "year": 2021,
+      "date": "2021-01-08",
+      "venue": "Wiley",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "publisher": "Wiley",
+      "doi": "10.1002/9781119606383",
+      "url": "https://onlinelibrary.wiley.com/doi/book/10.1002/9781119606383",
+      "abstract": "",
+      "abstract_source": "",
+      "keywords": [],
+      "areas": [
+        "cybersecurity-ics",
+        "ai-ml"
+      ],
+      "selected": false,
+      "pdf": "",
+      "dataset": "",
+      "code": ""
+    },
+    {
+      "type": "chapter",
+      "title": "Data Summarization Techniques for Big Data—A Survey",
+      "authors": [
+        "Z. R. Hesabi",
+        "Z. Tari",
+        "A. Goscinski",
+        "A. Fahad",
+        "I. Khalil",
+        "C. Queiroz"
+      ],
+      "year": 2015,
+      "date": "2015",
+      "venue": "Handbook on Data Centers",
+      "volume": "",
+      "issue": "",
+      "pages": "1109-1152",
+      "publisher": "Springer",
+      "doi": "10.1007/978-1-4939-2092-1_38",
+      "url": "https://link.springer.com/10.1007/978-1-4939-2092-1_38",
+      "abstract": "",
+      "abstract_source": "",
+      "keywords": [],
+      "areas": [
+        "data-science"
+      ],
+      "selected": false,
+      "pdf": "",
+      "dataset": "",
+      "code": ""
+    },
+    {
+      "type": "journal",
+      "title": "An Efficient Network Classification Based on Various-Widths Clustering and Semi-Supervised Stacking",
+      "authors": [
+        "Abdulmohsen Almalawi",
+        "Adil Fahad"
+      ],
+      "year": 2021,
+      "date": "2021",
+      "venue": "IEEE Access",
+      "volume": "9",
+      "issue": "",
+      "pages": "151681-151696",
+      "publisher": "IEEE",
+      "doi": "10.1109/access.2021.3123451",
+      "url": "https://ieeexplore.ieee.org/document/9591648/",
+      "abstract": "",
+      "abstract_source": "",
+      "keywords": [],
+      "areas": [
+        "data-science",
+        "ai-ml"
+      ],
+      "selected": false,
+      "pdf": "",
+      "dataset": "",
+      "code": ""
+    },
+    {
+      "type": "journal",
+      "title": "DP-IOT AD: Differentially private IOT anomaly detection with utility-privacy trade-off optimization",
+      "authors": [
+        "Adil Fahad"
+      ],
+      "year": 2024,
+      "venue": "International Journal of Communication Networks and Information Security",
+      "volume": "16",
+      "issue": "3",
+      "pages": "360-373",
+      "publisher": "",
+      "doi": "",
+      "url": "",
+      "abstract": "",
+      "abstract_source": "",
+      "keywords": [],
+      "areas": [
+        "iot-edge",
+        "cloud-privacy"
+      ],
+      "selected": false,
+      "pdf": "",
+      "dataset": "",
+      "code": "",
+      "date": "2024"
+    },
+    {
+      "type": "journal",
+      "title": "A Hybrid Cryptographic Mechanism for Secure Data Transmission in Edge AI Networks",
+      "authors": [
+        "Abdulmohsen Almalawi",
+        "Shabbir Hassan",
+        "Adil Fahad",
+        "Asif Irshad Khan"
+      ],
+      "year": 2024,
+      "date": "2024-02-06",
+      "venue": "International Journal of Computational Intelligence Systems",
+      "volume": "17",
+      "issue": "1",
+      "pages": "",
+      "publisher": "Springer",
+      "doi": "10.1007/s44196-024-00417-8",
+      "url": "https://link.springer.com/10.1007/s44196-024-00417-8",
+      "article_number": "24",
+      "abstract": "As Edge AI systems become more prevalent, ensuring data privacy and security in these decentralized networks is essential. In this work, a novel hybrid cryptographic mechanism was presented by combining Ant Lion Optimization (ALO) and Diffie–Hellman-based Twofish cryptography (DHT) for secure data transmission. The developed work collects the data from the created edge AI system and processes it using the Autoencoder. The Autoencoder learns the data patterns and identifies the malicious data entry. The Diffie–Hellman (DH) key exchange generates a shared secret key for encryption, while the ALO optimizes the key exchange and improves security performance. Further, the Twofish algorithm performs the data encryption using a generated secret key, preventing security threats during transmission. The implementation results of the study show that it achieved a higher accuracy of 99.45%, lower time consumption of 2 s, minimum delay of 0.8 s, and reduced energy consumption of 3.2 mJ.",
+      "abstract_source": "Open access article published under a Creative Commons licence (https://creativecommons.org/licenses/by/4.0).",
+      "keywords": [],
+      "areas": [
+        "iot-edge",
+        "cloud-privacy"
+      ],
+      "selected": false,
+      "pdf": "",
+      "dataset": "",
+      "code": ""
+    },
+    {
+      "type": "conference",
+      "title": "A Framework for Improving the Accuracy of Unsupervised Intrusion Detection for SCADA Systems",
+      "authors": [
+        "Abdulmohsen Almalawi",
+        "Zahir Tari",
+        "Adil Fahad",
+        "Ibrahim Khalil"
+      ],
+      "year": 2013,
+      "date": "2013-07",
+      "venue": "2013 12th IEEE International Conference on Trust, Security and Privacy in Computing and Communications",
+      "volume": "",
+      "issue": "",
+      "pages": "292-301",
+      "publisher": "IEEE",
+      "doi": "10.1109/trustcom.2013.40",
+      "url": "https://ieeexplore.ieee.org/document/6680854/",
+      "abstract": "",
+      "abstract_source": "",
+      "keywords": [],
+      "areas": [
+        "cybersecurity-ics"
+      ],
+      "selected": false,
+      "pdf": "",
+      "dataset": "",
+      "code": ""
+    },
+    {
+      "type": "journal",
+      "title": "Edge computing optimization: an enhanced algorithm for efficient caching and latency reduction",
+      "authors": [
+        "Abdulmohsen Almalawi",
+        "Shabbir Hassan",
+        "Adil Fahad",
+        "Asif Irshad Khan"
+      ],
+      "year": 2025,
+      "date": "2025-09",
+      "venue": "Egyptian Informatics Journal",
+      "volume": "31",
+      "issue": "",
+      "pages": "",
+      "publisher": "Elsevier",
+      "doi": "10.1016/j.eij.2025.100781",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S1110866525001744",
+      "article_number": "100781",
+      "abstract": "",
+      "abstract_source": "",
+      "keywords": [],
+      "areas": [
+        "iot-edge"
+      ],
+      "selected": false,
+      "pdf": "",
+      "dataset": "",
+      "code": ""
+    },
+    {
+      "type": "journal",
+      "title": "An optimal and stable feature selection approach for traffic classification based on multi-criterion fusion",
+      "authors": [
+        "Adil Fahad",
+        "Zahir Tari",
+        "Ibrahim Khalil",
+        "Abdulmohsen Almalawi",
+        "Albert Y. Zomaya"
+      ],
+      "year": 2014,
+      "date": "2014-07",
+      "venue": "Future Generation Computer Systems",
+      "volume": "36",
+      "issue": "",
+      "pages": "156-169",
+      "publisher": "Elsevier",
+      "doi": "10.1016/j.future.2013.09.015",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0167739X13001945",
+      "abstract": "",
+      "abstract_source": "",
+      "keywords": [],
+      "areas": [
+        "data-science"
+      ],
+      "selected": false,
+      "pdf": "",
+      "dataset": "",
+      "code": ""
+    },
+    {
+      "type": "conference",
+      "title": "IoT Malware Classification Through CNN and Naive Random Undersampling",
+      "authors": [
+        "Manal Alamari",
+        "Adil Fahad"
+      ],
+      "year": 2025,
+      "date": "2025-04-05",
+      "venue": "2025 IEEE 4th International Conference on Computing and Machine Intelligence (ICMI)",
+      "volume": "",
+      "issue": "",
+      "pages": "1-5",
+      "publisher": "IEEE",
+      "doi": "10.1109/icmi65310.2025.11141285",
+      "url": "https://ieeexplore.ieee.org/document/11141285/",
+      "abstract": "",
+      "abstract_source": "",
+      "keywords": [],
+      "areas": [
+        "iot-edge",
+        "cybersecurity-ics",
+        "ai-ml"
+      ],
+      "selected": false,
+      "pdf": "",
+      "dataset": "",
+      "code": ""
+    },
+    {
+      "type": "conference",
+      "title": "SCADAVT-A framework for SCADA security testbed based on virtualization technology",
+      "authors": [
+        "Abdulmohsen Almalawi",
+        "Zahir Tari",
+        "Ibrahim Khalil",
+        "Adil Fahad"
+      ],
+      "year": 2013,
+      "date": "2013-10",
+      "venue": "38th Annual IEEE Conference on Local Computer Networks",
+      "volume": "",
+      "issue": "",
+      "pages": "639-646",
+      "publisher": "IEEE",
+      "doi": "10.1109/lcn.2013.6761301",
+      "url": "https://ieeexplore.ieee.org/document/6761301/",
+      "abstract": "",
+      "abstract_source": "",
+      "keywords": [],
+      "areas": [
+        "cybersecurity-ics"
+      ],
+      "selected": false,
+      "pdf": "",
+      "dataset": "",
+      "code": ""
+    },
+    {
+      "type": "conference",
+      "title": "Fast Learning for Big Data Using Dynamic Function",
+      "authors": [
+        "T Alwajeeh",
+        "A F Alharthi",
+        "R F Rahmat",
+        "R Budiarto"
+      ],
+      "year": 2017,
+      "date": "2017-04",
+      "venue": "IOP Conference Series: Materials Science and Engineering",
+      "volume": "190",
+      "issue": "",
+      "pages": "",
+      "publisher": "IOP Publishing",
+      "doi": "10.1088/1757-899x/190/1/012015",
+      "url": "https://iopscience.iop.org/article/10.1088/1757-899X/190/1/012015",
+      "article_number": "012015",
+      "abstract": "",
+      "abstract_source": "",
+      "keywords": [],
+      "areas": [
+        "data-science",
+        "ai-ml"
+      ],
+      "selected": false,
+      "pdf": "",
+      "dataset": "",
+      "code": ""
+    },
+    {
+      "type": "book",
+      "title": "Network Classification for Traffic Management: Anomaly detection, feature selection, clustering and classification",
+      "authors": [
+        "Zahir Tari",
+        "Adil Fahad",
+        "Abdulmohsen Almalawi",
+        "Xun Yi"
+      ],
+      "year": 2020,
+      "date": "2020-01-24",
+      "venue": "IET",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "publisher": "IET",
+      "doi": "10.1049/pbpc032e",
+      "url": "https://digital-library.theiet.org/doi/book/10.1049/PBPC032E",
+      "abstract": "",
+      "abstract_source": "",
+      "keywords": [],
+      "areas": [
+        "data-science",
+        "cybersecurity-ics"
+      ],
+      "selected": false,
+      "pdf": "",
+      "dataset": "",
+      "code": ""
+    },
+    {
+      "type": "journal",
+      "title": "Towards an architecture for managing semantic knowledge in semantic repositories",
+      "authors": [
+        "Abdullah Alamri",
+        "Peter Bertok",
+        "Adil Fahad"
+      ],
+      "year": 2015,
+      "date": "2015-09-03",
+      "venue": "International Journal of Parallel, Emergent and Distributed Systems",
+      "volume": "30",
+      "issue": "5",
+      "pages": "411-425",
+      "publisher": "Taylor & Francis",
+      "doi": "10.1080/17445760.2014.933338",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/17445760.2014.933338",
+      "abstract": "",
+      "abstract_source": "",
+      "keywords": [],
+      "areas": [
+        "data-science"
+      ],
+      "selected": false,
+      "pdf": "",
+      "dataset": "",
+      "code": ""
+    },
+    {
+      "type": "journal",
+      "title": "Towards an Unsupervised Feature Selection Method for Effective Dynamic Features",
+      "authors": [
+        "Naif Almusallam",
+        "Zahir Tari",
+        "Jeffrey Chan",
+        "Adil Fahad",
+        "Abdulatif Alabdulatif",
+        "Mohammed Al-Naeem"
+      ],
+      "year": 2021,
+      "date": "2021",
+      "venue": "IEEE Access",
+      "volume": "9",
+      "issue": "",
+      "pages": "77149-77163",
+      "publisher": "IEEE",
+      "doi": "10.1109/access.2021.3082755",
+      "url": "https://ieeexplore.ieee.org/document/9438634/",
+      "abstract": "",
+      "abstract_source": "",
+      "keywords": [],
+      "areas": [
+        "data-science"
+      ],
+      "selected": false,
+      "pdf": "",
+      "dataset": "",
+      "code": ""
+    },
+    {
+      "type": "journal",
+      "title": "kNNVWC: An Efficient k-Nearest Neighbors Approach Based on Various-Widths Clustering",
+      "authors": [
+        "Abdul Mohsen Almalawi",
+        "Adil Fahad",
+        "Zahir Tari",
+        "Muhammad Aamir Cheema",
+        "Ibrahim Khalil"
+      ],
+      "year": 2016,
+      "date": "2016-01-01",
+      "venue": "IEEE Transactions on Knowledge and Data Engineering",
+      "volume": "28",
+      "issue": "1",
+      "pages": "68-81",
+      "publisher": "IEEE",
+      "doi": "10.1109/tkde.2015.2460735",
+      "url": "https://ieeexplore.ieee.org/document/7166319/",
+      "abstract": "",
+      "abstract_source": "",
+      "keywords": [],
+      "areas": [
+        "data-science",
+        "cybersecurity-ics"
+      ],
+      "selected": false,
+      "pdf": "",
+      "dataset": "",
+      "code": ""
+    },
+    {
+      "type": "journal",
+      "title": "The mediator authorization-security model for heterogeneous semantic knowledge bases",
+      "authors": [
+        "Abdullah Alamri",
+        "Peter Bertok",
+        "James A. Thom",
+        "Adil Fahad"
+      ],
+      "year": 2016,
+      "date": "2016-02",
+      "venue": "Future Generation Computer Systems",
+      "volume": "55",
+      "issue": "",
+      "pages": "227-237",
+      "publisher": "Elsevier",
+      "doi": "10.1016/j.future.2015.03.004",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0167739X1500059X",
+      "abstract": "",
+      "abstract_source": "",
+      "keywords": [],
+      "areas": [
+        "cloud-privacy"
+      ],
+      "selected": false,
+      "pdf": "",
+      "dataset": "",
+      "code": ""
+    },
+    {
+      "type": "journal",
+      "title": "An IoT based system for magnify air pollution monitoring and prognosis using hybrid artificial intelligence technique",
+      "authors": [
+        "Abdulmohsen Almalawi",
+        "Fawaz Alsolami",
+        "Asif Irshad Khan",
+        "Ali Alkhathlan",
+        "Adil Fahad",
+        "Kashif Irshad",
+        "Sana Qaiyum",
+        "Ahmed S. Alfakeeh"
+      ],
+      "year": 2022,
+      "date": "2022-04",
+      "venue": "Environmental Research",
+      "volume": "206",
+      "issue": "",
+      "pages": "",
+      "publisher": "Elsevier",
+      "doi": "10.1016/j.envres.2021.112576",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0013935121018776",
+      "article_number": "112576",
+      "abstract": "",
+      "abstract_source": "",
+      "keywords": [],
+      "areas": [
+        "iot-edge",
+        "ai-ml"
+      ],
+      "selected": false,
+      "pdf": "",
+      "dataset": "",
+      "code": ""
+    },
+    {
+      "type": "chapter",
+      "title": "Supervisory Control and Data Acquisition (SCADA): An Introduction",
+      "authors": [
+        "Zahir Tari",
+        "Ibrahim Khalil",
+        "Abdulmohsen Almalawi",
+        "Adil Fahad",
+        "Albert Y. Zomaya",
+        "Abdun Mahmood",
+        "Carlos Queiroz"
+      ],
+      "year": 2016,
+      "date": "2016-08-15",
+      "venue": "Wiley Encyclopedia of Electrical and Electronics Engineering",
+      "volume": "",
+      "issue": "",
+      "pages": "1-12",
+      "publisher": "Wiley",
+      "doi": "10.1002/047134608x.w8319",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/047134608X.W8319",
+      "abstract": "",
+      "abstract_source": "",
+      "keywords": [],
+      "areas": [
+        "cybersecurity-ics"
+      ],
+      "selected": false,
+      "pdf": "",
+      "dataset": "",
+      "code": ""
+    },
+    {
+      "type": "conference",
+      "title": "CluClas: Hybrid clustering-classification approach for accurate and efficient network classification",
+      "authors": [
+        "Adil Fahad",
+        "Kurayman Alharthi",
+        "Zahir Tari",
+        "Abdulmohsen Almalawi",
+        "Ibrahim Khalil"
+      ],
+      "year": 2014,
+      "date": "2014-09",
+      "venue": "39th Annual IEEE Conference on Local Computer Networks",
+      "volume": "",
+      "issue": "",
+      "pages": "168-176",
+      "publisher": "IEEE",
+      "doi": "10.1109/lcn.2014.6925769",
+      "url": "https://ieeexplore.ieee.org/document/6925769/",
+      "abstract": "",
+      "abstract_source": "",
+      "keywords": [],
+      "areas": [
+        "data-science"
+      ],
+      "selected": false,
       "pdf": "",
       "dataset": "",
       "code": ""

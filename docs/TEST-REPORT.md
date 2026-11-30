@@ -93,3 +93,17 @@ server. GitHub Pages serves gzip/brotli with caching, so production scores shoul
 - Browser test against the live site: **538/538 checks passed** (7 devices × JavaScript on/off).
 - Lighthouse on the live site (mobile): `/` 98 · `/ar/` 100 · `/publications/` 100 performance;
   100 accessibility, 100 best practices, 100 SEO on all three; LCP 1.0–1.3 s.
+
+## 7. Publication import from Google Scholar (1 Dec 2026)
+
+- Google Scholar BibTeX export: 47 records → **30 new publications added** (35 in total). Each was checked
+  against Crossref, and DOI, venue, volume, issue, pages, date, full author list and publisher URL come from the
+  Crossref record. Two 2024 papers have no DOI registered (IJCNIS, IJASCA) and use the export data.
+- Not imported (data-quality problems in the Scholar profile): 6 junk/misattributed records (journal table-of-contents
+  text, a conference committee list, "Publications for Albert Zomaya", *Latent Dirichlet Allocation* by Blei et al.),
+  2 incomplete duplicates, 4 chapters of the *SCADA Security* book (the book itself is listed), and 1 retracted article
+  (Heliyon 2024).
+- Corrections against Crossref: SCADA encyclopedia chapter 2016 (not 1999), TIFS paper 2016, kNNVWC → IEEE TKDE 2016,
+  IOP paper → conference.
+- Abstracts reproduced only for Creative Commons open-access articles (MDPI ×3, Springer IJCIS).
+- Rebuild: 96 pages, 90 indexable; `check_site.py` 0 errors; browser test 1,378/1,378 checks passed.
