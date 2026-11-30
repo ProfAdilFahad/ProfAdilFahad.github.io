@@ -1,0 +1,144 @@
+{
+  "_comment": "Biography, education, research interests, teaching, supervision, CV and activities. Every text field has an English (en) and Arabic (ar) version.",
+
+  "intro": {
+    "en": "I am a Professor of Computer Science at Al-Baha University, Saudi Arabia, with more than 20 years of experience in higher education. My research brings together artificial intelligence, machine learning, cybersecurity, IoT, industrial control systems and big-data analytics. My academic work includes research, teaching, postgraduate supervision and academic leadership.",
+    "ar": "أستاذ علوم الحاسب بجامعة الباحة، أمتلك خبرة تتجاوز عشرين عامًا في التعليم العالي، تشمل البحث العلمي والتدريس والإشراف على الدراسات العليا والقيادة الأكاديمية. تتركز أبحاثي على الذكاء الاصطناعي وتعلم الآلة والأمن السيبراني وأمن إنترنت الأشياء والأنظمة الصناعية وتحليل البيانات الضخمة."
+  },
+
+  "biography": [
+    {
+      "en": "Adil Fahad Alorabi is a Professor of Computer Science at the College of Computer Science and Information, Al-Baha University, Saudi Arabia. He has more than 20 years of experience in higher education spanning research, teaching, postgraduate supervision and academic leadership.",
+      "ar": "عادل فهد العرابي أستاذ علوم الحاسب بكلية علوم الحاسب والمعلومات في جامعة الباحة بالمملكة العربية السعودية، ويمتلك خبرة تتجاوز عشرين عامًا في التعليم العالي تشمل البحث العلمي والتدريس والإشراف على طلاب الدراسات العليا والقيادة الأكاديمية."
+    },
+    {
+      "en": "He received his PhD in Computer Science (2015) and his Master of Information Technology (2008) from RMIT University, Australia, and his Bachelor of Science in Computer (2003) from King Abdulaziz University. At RMIT University he also worked as a software developer and tutored undergraduate and postgraduate IT units.",
+      "ar": "حصل على الدكتوراه في علوم الحاسب عام 2015 والماجستير في تقنية المعلومات عام 2008 من جامعة RMIT في أستراليا، والبكالوريوس في علوم الحاسب عام 2003 من جامعة الملك عبدالعزيز. وعمل خلال وجوده في جامعة RMIT مطورًا للبرمجيات ومدرسًا لمقررات تقنية المعلومات في مرحلتي البكالوريوس والدراسات العليا."
+    },
+    {
+      "en": "His research brings together artificial intelligence, machine learning, cybersecurity, the Internet of Things, industrial control systems and big-data analytics, with work on anomaly and intrusion detection for SCADA systems, clustering algorithms for big data, feature selection for network traffic classification and deep learning for sentiment analysis.",
+      "ar": "تجمع أبحاثه بين الذكاء الاصطناعي وتعلم الآلة والأمن السيبراني وإنترنت الأشياء وأنظمة التحكم الصناعية وتحليل البيانات الضخمة، وتشمل كشف الشذوذ والتسلل في أنظمة SCADA، وخوارزميات العنقدة للبيانات الضخمة، واختيار الخصائص لتصنيف حركة مرور الشبكات، والتعلم العميق لتحليل المشاعر."
+    },
+    {
+      "en": "At Al-Baha University he has served as Chair of the Engineering & Computer Science Department, Director of Higher Education & Research, Chair of the Computer Information Systems Department and Vice Dean of the Library Deanship. He is a member of IEEE, an editorial board member of the Al-Baha University Journal of Applied Sciences, and a peer reviewer for leading journals.",
+      "ar": "تولى في جامعة الباحة رئاسة قسم الهندسة وعلوم الحاسب، وإدارة التعليم العالي والبحث العلمي، ورئاسة قسم نظم المعلومات الحاسوبية، ووكالة عمادة المكتبات. وهو عضو في IEEE، وعضو هيئة تحرير مجلة جامعة الباحة للعلوم التطبيقية، ومحكّم علمي في عدد من المجلات العلمية الرائدة."
+    }
+  ],
+
+  "education": [
+    {
+      "degree": { "en": "PhD in Computer Science", "ar": "دكتوراه في علوم الحاسب" },
+      "institution": { "en": "RMIT University, Australia", "ar": "جامعة RMIT، أستراليا" },
+      "year": "2015"
+    },
+    {
+      "degree": { "en": "Master of Information Technology", "ar": "ماجستير في تقنية المعلومات" },
+      "institution": { "en": "RMIT University, Australia", "ar": "جامعة RMIT، أستراليا" },
+      "year": "2008"
+    },
+    {
+      "degree": { "en": "Bachelor of Science, Computer", "ar": "بكالوريوس العلوم في الحاسب" },
+      "institution": { "en": "King Abdulaziz University, Saudi Arabia", "ar": "جامعة الملك عبدالعزيز، المملكة العربية السعودية" },
+      "year": "2003"
+    }
+  ],
+
+  "alumni_of": [
+    { "name": "RMIT University", "url": "https://www.rmit.edu.au/" },
+    { "name": "King Abdulaziz University", "url": "https://www.kau.edu.sa/" }
+  ],
+
+  "research_interests": [
+    {
+      "id": "ai-ml",
+      "title": { "en": "Artificial intelligence and machine learning", "ar": "الذكاء الاصطناعي وتعلم الآلة" },
+      "text": { "en": "Intelligent threat detection, behavioral analytics and applied AI.", "ar": "الكشف الذكي عن التهديدات والتحليلات السلوكية وتطبيقات الذكاء الاصطناعي." }
+    },
+    {
+      "id": "cybersecurity-ics",
+      "title": { "en": "Cybersecurity and industrial control systems", "ar": "الأمن السيبراني وأنظمة التحكم الصناعية" },
+      "text": { "en": "Intrusion and anomaly detection, SCADA and critical infrastructure security.", "ar": "كشف التسلل والشذوذ وأمن أنظمة SCADA والبنية التحتية الحرجة." }
+    },
+    {
+      "id": "iot-edge",
+      "title": { "en": "IoT and edge computing", "ar": "إنترنت الأشياء والحوسبة الطرفية" },
+      "text": { "en": "Security of connected devices and edge AI.", "ar": "أمن الأجهزة المتصلة والذكاء الاصطناعي الطرفي." }
+    },
+    {
+      "id": "data-science",
+      "title": { "en": "Data science and network analytics", "ar": "علم البيانات وتحليل الشبكات" },
+      "text": { "en": "Big-data clustering, feature selection and network traffic classification.", "ar": "عنقدة البيانات الضخمة واختيار الخصائص وتصنيف حركة مرور الشبكات." }
+    },
+    {
+      "id": "cloud-privacy",
+      "title": { "en": "Cloud security and privacy", "ar": "أمن الحوسبة السحابية والخصوصية" },
+      "text": { "en": "Privacy-preserving analytics, distributed systems and secure cloud environments.", "ar": "التحليلات المحافظة على الخصوصية والأنظمة الموزعة وأمن البيئات السحابية." }
+    }
+  ],
+
+  "research_innovation": {
+    "en": "Contributions to funded research and interdisciplinary and international collaboration, with interests in applied AI, patent development and technology transfer.",
+    "ar": "المشاركة في الأبحاث الممولة والتعاون البحثي الدولي ومتعدد التخصصات، مع الاهتمام بتطبيقات الذكاء الاصطناعي ونقل التقنية وتطوير براءات الاختراع."
+  },
+
+  "teaching": {
+    "intro": {
+      "en": "Courses taught at Al-Baha University include:",
+      "ar": "من المقررات التي يدرّسها في جامعة الباحة:"
+    },
+    "courses": [
+      { "en": "Network Security", "ar": "أمن الشبكات" },
+      { "en": "Distributed Systems", "ar": "الأنظمة الموزعة" },
+      { "en": "Research Methods", "ar": "مناهج البحث" }
+    ],
+    "earlier": {
+      "en": "Earlier teaching includes tutoring undergraduate and postgraduate IT units at RMIT University (2014) and lecturing at Al-Baha University (2009–2010).",
+      "ar": "ومن خبراته التدريسية السابقة تدريس مقررات تقنية المعلومات لمرحلتي البكالوريوس والدراسات العليا في جامعة RMIT عام 2014، والعمل محاضرًا في جامعة الباحة (2009–2010)."
+    }
+  },
+
+  "supervision": {
+    "text": {
+      "en": "Supervised approximately ten master’s theses and examined PhD dissertations, with an emphasis on research quality, methodology and graduate mentoring.",
+      "ar": "الإشراف على نحو عشر رسائل ماجستير والمشاركة في مناقشة أطروحات الدكتوراه، مع التركيز على جودة البحث العلمي والتدريب البحثي."
+    },
+    "areas_intro": {
+      "en": "Supervision areas:",
+      "ar": "مجالات الإشراف:"
+    },
+    "_theses_comment": "Add verified thesis records here: { \"title\": {\"en\":..., \"ar\":...}, \"student\": \"...\", \"degree\": {\"en\":\"MSc\",\"ar\":\"ماجستير\"}, \"year\": \"2024\", \"role\": {\"en\":\"Supervisor\",\"ar\":\"مشرف\"} }",
+    "theses": []
+  },
+
+  "appointments": [
+    { "period": { "en": "2025–Present", "ar": "2025–الآن" }, "title": { "en": "Professor of Computer Science", "ar": "أستاذ علوم الحاسب" }, "org": { "en": "Al-Baha University", "ar": "جامعة الباحة" } },
+    { "period": { "en": "2020–2025", "ar": "2020–2025" }, "title": { "en": "Associate Professor", "ar": "أستاذ مشارك" }, "org": { "en": "Al-Baha University", "ar": "جامعة الباحة" } },
+    { "period": { "en": "2015–2020", "ar": "2015–2020" }, "title": { "en": "Assistant Professor", "ar": "أستاذ مساعد" }, "org": { "en": "Al-Baha University", "ar": "جامعة الباحة" } },
+    { "period": { "en": "2014", "ar": "2014" }, "title": { "en": "Tutor, undergraduate and postgraduate IT units", "ar": "مدرس لمقررات تقنية المعلومات للبكالوريوس والدراسات العليا" }, "org": { "en": "RMIT University", "ar": "جامعة RMIT" } },
+    { "period": { "en": "2013–2014", "ar": "2013–2014" }, "title": { "en": "Software Developer", "ar": "مطور برمجيات" }, "org": { "en": "RMIT University", "ar": "جامعة RMIT" } },
+    { "period": { "en": "2009–2010", "ar": "2009–2010" }, "title": { "en": "Lecturer", "ar": "محاضر" }, "org": { "en": "Al-Baha University", "ar": "جامعة الباحة" } },
+    { "period": { "en": "2004–2005", "ar": "2004–2005" }, "title": { "en": "Teaching Assistant", "ar": "معيد" }, "org": { "en": "Al-Baha University", "ar": "جامعة الباحة" } }
+  ],
+
+  "leadership": [
+    { "period": "2018–2023", "title": { "en": "Chair, Engineering & Computer Science Department", "ar": "رئيس قسم الهندسة وعلوم الحاسب" } },
+    { "period": "2016–2018", "title": { "en": "Director of Higher Education & Research", "ar": "مدير التعليم العالي والبحث العلمي" } },
+    { "period": "2015–2018", "title": { "en": "Chair, Computer Information Systems Department", "ar": "رئيس قسم نظم المعلومات الحاسوبية" } },
+    { "period": "2015", "title": { "en": "Vice Dean, Library Deanship", "ar": "وكيل عمادة المكتبات" } }
+  ],
+
+  "activities": {
+    "memberships": [
+      { "en": "Member, IEEE", "ar": "عضو IEEE" },
+      { "en": "Member, Computer Science Department Council", "ar": "عضو مجلس قسم علوم الحاسب" },
+      { "en": "Member, College of Computer Science Council", "ar": "عضو مجلس كلية علوم الحاسب" }
+    ],
+    "editorial": [
+      { "en": "Editorial Board Member, Al-Baha University Journal of Applied Sciences", "ar": "عضو هيئة تحرير مجلة جامعة الباحة للعلوم التطبيقية" },
+      { "en": "Peer reviewer for IEEE TKDE, Pattern Recognition, Computer Networks and ACM Computing Surveys, among others", "ar": "محكّم علمي في IEEE TKDE وPattern Recognition وComputer Networks وACM Computing Surveys وغيرها" }
+    ],
+    "recognition": [
+      { "en": "Recognized by the Cultural Attaché for research achievement", "ar": "تكريم من الملحقية الثقافية تقديرًا للإنجاز البحثي" }
+    ]
+  }
+}

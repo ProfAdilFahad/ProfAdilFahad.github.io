@@ -1,0 +1,5 @@
+{
+  "_comment": "News and academic achievements shown on the home page (newest first). Leave empty to hide the block.",
+  "_example": { "date": "2026-09-01", "text": { "en": "Short news item.", "ar": "خبر مختصر." }, "url": "" },
+  "news": []
+}

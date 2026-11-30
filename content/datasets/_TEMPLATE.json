@@ -1,0 +1,57 @@
+{
+  "_comment": "TEMPLATE — files whose name starts with _ are ignored by the build. Copy to content/datasets/<slug>.json, fill in, and delete any section you do not need (empty sections are not shown). Text fields accept either a plain string or {\"en\": ..., \"ar\": ...}. Publish only datasets that have really been released.",
+
+  "slug": "example-ics-intrusion-dataset-2026",
+  "title": { "en": "Example ICS Intrusion Dataset 2026", "ar": "مجموعة بيانات تجريبية لكشف التسلل 2026" },
+  "short": { "en": "One-sentence description used in listings and search results.", "ar": "وصف من جملة واحدة يظهر في القوائم ونتائج البحث." },
+  "version": "1.0",
+  "date_published": "2026-01-15",
+  "doi": "10.5281/zenodo.0000000",
+  "license": { "name": "CC BY 4.0", "url": "https://creativecommons.org/licenses/by/4.0/" },
+  "creators": ["Adil Fahad Alorabi"],
+  "keywords": ["intrusion detection", "SCADA", "ICS"],
+
+  "overview": { "en": "Dataset overview.", "ar": "نظرة عامة." },
+  "motivation": { "en": "Research motivation.", "ar": "الدافع البحثي." },
+  "contributions": [
+    { "en": "Main contribution 1.", "ar": "الإسهام الأول." }
+  ],
+  "methodology": { "en": "How the data were collected (testbed, tools, duration, labelling).", "ar": "منهجية جمع البيانات." },
+  "architecture": {
+    "text": { "en": "Description of the testbed / dataset architecture.", "ar": "وصف بنية مجموعة البيانات." },
+    "image": "assets/images/datasets/example-architecture.webp",
+    "image_alt": { "en": "Architecture diagram of the data-collection testbed", "ar": "مخطط بنية بيئة جمع البيانات" }
+  },
+  "distribution": {
+    "caption": { "en": "Records per class", "ar": "عدد السجلات لكل فئة" },
+    "headers": ["Class", "Records", "Share"],
+    "rows": [["Benign", "100,000", "80%"], ["Attack", "25,000", "20%"]]
+  },
+  "features": {
+    "caption": { "en": "Feature description", "ar": "وصف الخصائص" },
+    "headers": ["Feature", "Type", "Description"],
+    "rows": [["flow_duration", "float", "Duration of the flow in seconds"]]
+  },
+  "statistics": {
+    "caption": { "en": "Descriptive statistics", "ar": "الإحصاءات الوصفية" },
+    "headers": ["Feature", "Mean", "Std", "Min", "Max"],
+    "rows": [["flow_duration", "1.2", "0.4", "0", "60"]]
+  },
+  "benchmarks": {
+    "caption": { "en": "Baseline results", "ar": "نتائج المقارنة المرجعية" },
+    "headers": ["Model", "Accuracy", "F1-score"],
+    "rows": [["Random Forest", "0.98", "0.97"]]
+  },
+  "downloads": [
+    { "label": "Zenodo record", "url": "https://zenodo.org/records/0000000", "format": "CSV", "size": "1.2 GB" }
+  ],
+  "source_code": [
+    { "label": "Feature extraction scripts", "url": "https://github.com/OWNER/REPO" }
+  ],
+  "citation": "Alorabi, A. F. (2026). Example ICS Intrusion Dataset 2026 (Version 1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.0000000",
+  "bibtex": "@dataset{alorabi2026example,\n  author = {Alorabi, Adil Fahad},\n  title = {Example ICS Intrusion Dataset 2026},\n  year = {2026},\n  version = {1.0},\n  publisher = {Zenodo},\n  doi = {10.5281/zenodo.0000000}\n}",
+  "version_history": [
+    { "version": "1.0", "date": "2026-01-15", "notes": { "en": "Initial release.", "ar": "الإصدار الأول." } }
+  ],
+  "publications": ["slug-of-related-publication"]
+}

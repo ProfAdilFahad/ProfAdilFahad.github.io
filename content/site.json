@@ -1,0 +1,59 @@
+{
+  "_comment": "Global site settings. base_url is overridden automatically by GitHub Actions (SITE_URL) when deploying.",
+  "base_url": "https://USERNAME.github.io",
+  "default_language": "en",
+
+  "name": { "en": "Adil Fahad Alorabi", "ar": "عادل فهد العرابي" },
+  "honorific_name": { "en": "Prof. Adil Fahad Alorabi", "ar": "الأستاذ الدكتور عادل فهد العرابي" },
+  "given_name": "Adil",
+  "family_name": "Alorabi",
+  "alternate_names": ["Adil Fahad", "A. Fahad", "Adil Fahad Alorabi", "عادل فهد العرابي"],
+  "publication_name_aliases": ["Adil Fahad", "A. Fahad"],
+
+  "job_title": { "en": "Professor of Computer Science", "ar": "أستاذ علوم الحاسب" },
+  "department": { "en": "College of Computer Science and Information", "ar": "كلية علوم الحاسب والمعلومات" },
+  "university": { "en": "Al-Baha University", "ar": "جامعة الباحة" },
+  "country": { "en": "Saudi Arabia", "ar": "المملكة العربية السعودية" },
+  "tagline": { "en": "Cybersecurity & Artificial Intelligence", "ar": "الأمن السيبراني والذكاء الاصطناعي" },
+  "university_url": "https://bu.edu.sa/",
+
+  "email": "afalharthi@bu.edu.sa",
+  "phone": "+966539392235",
+  "phone_display": "+966 53 939 2235",
+
+  "photo": "assets/images/adil-fahad-alorabi",
+  "logo": "assets/images/bu-logo",
+
+  "_profiles_comment": "Leave url empty to hide a profile. Every non-empty url is shown on the site and added to schema.org sameAs.",
+  "profiles": [
+    { "id": "scholar", "label": "Google Scholar", "url": "https://scholar.google.com/citations?user=0_lpixgAAAAJ" },
+    { "id": "orcid", "label": "ORCID", "url": "" },
+    { "id": "scopus", "label": "Scopus", "url": "" },
+    { "id": "wos", "label": "Web of Science", "url": "" },
+    { "id": "researchgate", "label": "ResearchGate", "url": "https://www.researchgate.net/profile/Adil_Fahad/research" },
+    { "id": "dblp", "label": "dblp", "url": "" },
+    { "id": "github", "label": "GitHub", "url": "" },
+    { "id": "university", "label": { "en": "University Profile", "ar": "الصفحة الجامعية" }, "url": "" }
+  ],
+
+  "metrics": {
+    "items": [
+      { "value": "35+", "label": { "en": "Publications", "ar": "بحثًا منشورًا" } },
+      { "value": "2,789", "label": { "en": "Citations", "ar": "استشهادًا" } },
+      { "value": "18", "label": { "en": "h-index", "ar": "مؤشر h" } },
+      { "value": "21", "label": { "en": "i10-index", "ar": "مؤشر i10" } }
+    ],
+    "note": {
+      "en": "Source: CV / Google Scholar snapshot, September 2026; not live metrics.",
+      "ar": "المؤشرات وفق السيرة الذاتية وGoogle Scholar، سبتمبر 2026؛ ليست بيانات لحظية."
+    }
+  },
+
+  "cv_pdf": { "en": "assets/documents/cv-adil-fahad-alorabi-en.pdf", "ar": "assets/documents/cv-adil-fahad-alorabi-ar.pdf" },
+
+  "verification": {
+    "_comment": "Paste the content value of the HTML-tag verification method from Google Search Console / Bing Webmaster Tools.",
+    "google": "",
+    "bing": ""
+  }
+}

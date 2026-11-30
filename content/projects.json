@@ -1,0 +1,15 @@
+{
+  "_comment": "Research projects. The section is hidden from search engines (noindex, not in sitemap) while this list is empty. See README.md › Adding a research project.",
+  "_example": {
+    "slug": "example-project",
+    "title": { "en": "Project title", "ar": "عنوان المشروع" },
+    "period": "2024–2026",
+    "role": { "en": "Principal Investigator", "ar": "الباحث الرئيس" },
+    "funder": { "en": "Funding body", "ar": "جهة التمويل" },
+    "status": { "en": "Ongoing", "ar": "قائم" },
+    "summary": { "en": "One-paragraph description.", "ar": "وصف مختصر." },
+    "links": [ { "label": "Project website", "url": "https://example.org" } ],
+    "publications": ["slug-of-related-publication"]
+  },
+  "projects": []
+}

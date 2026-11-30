@@ -1,0 +1,14 @@
+{
+  "_comment": "Research source code and algorithms. The section is hidden from search engines while this list is empty. See README.md › Adding source code.",
+  "_example": {
+    "name": "repository-name",
+    "title": { "en": "Short title", "ar": "عنوان مختصر" },
+    "description": { "en": "What the code does and which paper it reproduces.", "ar": "وصف الكود والبحث المرتبط به." },
+    "url": "https://github.com/OWNER/repository-name",
+    "language": "Python",
+    "license": "MIT",
+    "doi": "",
+    "publications": ["slug-of-related-publication"]
+  },
+  "repositories": []
+}
