@@ -82,18 +82,22 @@ if "USERNAME" in BASE_URL:
           "(GitHub Actions sets SITE_URL automatically).", file=sys.stderr)
 
 
-def git_date():
+def git_datetime() -> str:
+    """Last commit time as strict ISO 8601 with timezone, e.g. 2026-12-01T18:42:13+03:00."""
     try:
-        out = subprocess.run(["git", "log", "-1", "--format=%cs"], cwd=ROOT,
+        out = subprocess.run(["git", "log", "-1", "--format=%cI"], cwd=ROOT,
                              capture_output=True, text=True, timeout=10)
         if out.returncode == 0 and out.stdout.strip():
             return out.stdout.strip()
     except Exception:
         pass
-    return dt.date.today().isoformat()
+    return dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
 
 
-LASTMOD = git_date()
+# Schema.org dateModified must be a full datetime (Google rejects a bare date);
+# the sitemap <lastmod> keeps the plain YYYY-MM-DD form.
+LASTMOD_ISO = git_datetime()
+LASTMOD = LASTMOD_ISO[:10]
 YEAR = dt.date.today().year
 
 
@@ -775,7 +779,7 @@ def build_home(lang):
          "name": HNAME["en"], "alternateName": HNAME["ar"], "inLanguage": ["en", "ar"],
          "publisher": {"@id": PERSON_ID}, "about": {"@id": PERSON_ID}},
         {"@context": "https://schema.org", "@type": "ProfilePage", "url": abs_url(lang), "name": title,
-         "inLanguage": lang, "dateModified": LASTMOD, "isPartOf": {"@id": WEBSITE_ID},
+         "inLanguage": lang, "dateModified": LASTMOD_ISO, "isPartOf": {"@id": WEBSITE_ID},
          "mainEntity": person_ld(lang)},
     ]
     render(lang, "", "home", title, DESCRIPTIONS["home"][lang], body, ld=ld, og_type="profile")
