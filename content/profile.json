@@ -20,8 +20,8 @@
       "ar": "تجمع أبحاثه بين الذكاء الاصطناعي وتعلم الآلة والأمن السيبراني وإنترنت الأشياء وأنظمة التحكم الصناعية وتحليل البيانات الضخمة، وتشمل كشف الشذوذ والتسلل في أنظمة SCADA، وخوارزميات العنقدة للبيانات الضخمة، واختيار الخصائص لتصنيف حركة مرور الشبكات، والتعلم العميق لتحليل المشاعر."
     },
     {
-      "en": "At Al-Baha University he has served as Chair of the Engineering & Computer Science Department, Director of Higher Education & Research, Chair of the Computer Information Systems Department and Vice Dean of the Library Deanship. He is a member of IEEE, an editorial board member of the Al-Baha University Journal of Applied Sciences, and a peer reviewer for leading journals.",
-      "ar": "تولى في جامعة الباحة رئاسة قسم الهندسة وعلوم الحاسب، وإدارة التعليم العالي والبحث العلمي، ورئاسة قسم نظم المعلومات الحاسوبية، ووكالة عمادة المكتبات. وهو عضو في IEEE، وعضو هيئة تحرير مجلة جامعة الباحة للعلوم التطبيقية، ومحكّم علمي في عدد من المجلات العلمية الرائدة."
+      "en": "At Al-Baha University he has served as Chair of the Engineering & Computer Science Department, Head of the Scientific Research & Graduate Studies Unit at the College, Chair of the Computer Information Systems Department and Vice Dean of the Library Deanship. He is a member of IEEE, an editorial board member of the Al-Baha University Journal of Applied Sciences, and a peer reviewer for leading journals.",
+      "ar": "تولى في جامعة الباحة رئاسة قسم الهندسة وعلوم الحاسب، ورئاسة وحدة البحث العلمي والدراسات العليا بالكلية، ورئاسة قسم نظم المعلومات الحاسوبية، ووكالة عمادة المكتبات. وهو عضو في IEEE، وعضو هيئة تحرير مجلة جامعة الباحة للعلوم التطبيقية، ومحكّم علمي في عدد من المجلات العلمية الرائدة."
     }
   ],
 
@@ -122,7 +122,7 @@
 
   "leadership": [
     { "period": "2018–2023", "title": { "en": "Chair, Engineering & Computer Science Department", "ar": "رئيس قسم الهندسة وعلوم الحاسب" } },
-    { "period": "2016–2018", "title": { "en": "Director of Higher Education & Research", "ar": "مدير التعليم العالي والبحث العلمي" } },
+    { "period": "2016–2018", "title": { "en": "Head of the Scientific Research & Graduate Studies Unit, College", "ar": "رئيس وحدة البحث العلمي والدراسات العليا بالكلية" } },
     { "period": "2015–2018", "title": { "en": "Chair, Computer Information Systems Department", "ar": "رئيس قسم نظم المعلومات الحاسوبية" } },
     { "period": "2015", "title": { "en": "Vice Dean, Library Deanship", "ar": "وكيل عمادة المكتبات" } }
   ],
