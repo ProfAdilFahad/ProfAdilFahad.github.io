@@ -1174,9 +1174,41 @@ def build_teaching(lang):
 <p>{e(tr(te["intro"], lang))}</p>
 <ul class="card-grid">{"".join(f"<li><h3>{e(tr(c, lang))}</h3></li>" for c in te["courses"])}</ul>
 <p>{e(tr(te.get("earlier"), lang))}</p>
+{submission_link_html(lang)}
 <p><a href="{e(url(lang, "supervision/"))}">{e(tr(SEC["supervision"]["label"], lang))}</a> · <a href="{e(url(lang, "cv/"))}">{e(tr(SEC["cv"]["label"], lang))}</a></p>"""
     render(lang, "teaching/", "teaching", page_title("teaching", lang), DESCRIPTIONS["teaching"][lang], body,
            crumbs=crumbs_for("teaching", lang))
+
+
+def submission_link_html(lang):
+    sub = PROFILE["teaching"].get("submission")
+    if not sub:
+        return ""
+    return f'<p><a class="btn btn-primary" href="{e(url(lang, sub["path"]))}">{e(tr(sub["link_label"], lang))}</a></p>'
+
+
+def build_submission(lang):
+    """Course-section chooser: each section links to its own submission form (no data is collected here)."""
+    sub = PROFILE["teaching"].get("submission")
+    if not sub:
+        return
+    steps = "".join(f"<li>{e(tr(s, lang))}</li>" for s in sub["steps"])
+    courses = []
+    for c in sub["courses"]:
+        cards = "".join(
+            f'<li><a href="{e(s["url"])}" target="_blank" rel="noopener"><h3>{e(s["section"])}</h3>'
+            f'<p>{e(tr(sub["crn_label"], lang))} {e(s["crn"])}</p></a></li>'
+            for s in c["sections"])
+        courses.append(f'<h2>{e(c["code"])}</h2>\n<ul class="card-grid">{cards}</ul>')
+    body = f"""<h1>{e(tr(sub["title"], lang))}</h1>
+<p>{e(tr(sub["intro"], lang))}</p>
+<ol>{steps}</ol>
+{chr(10).join(courses)}
+<p class="notice">{e(tr(sub["note"], lang))}</p>"""
+    title = f"{tr(sub['title'], lang)} | {tr(HNAME, lang)}"
+    # A student utility page: kept out of search results and the sitemap; reached from the Teaching page.
+    render(lang, sub["path"], "teaching", title, tr(sub["description"], lang), body,
+           crumbs=crumbs_for("teaching", lang, [(tr(sub["title"], lang), sub["path"])]), indexable=False)
 
 
 def build_supervision(lang):
@@ -1349,6 +1381,7 @@ def main():
         build_datasets(lang)
         build_code(lang)
         build_teaching(lang)
+        build_submission(lang)
         build_supervision(lang)
         build_activities(lang)
         build_cv(lang)

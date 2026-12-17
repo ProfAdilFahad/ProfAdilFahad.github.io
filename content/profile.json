@@ -94,6 +94,42 @@
     "earlier": {
       "en": "Earlier teaching includes tutoring undergraduate and postgraduate IT units at RMIT University (2014) and lecturing at Al-Baha University (2009–2010).",
       "ar": "ومن خبراته التدريسية السابقة تدريس مقررات تقنية المعلومات لمرحلتي البكالوريوس والدراسات العليا في جامعة RMIT عام 2014، والعمل محاضرًا في جامعة الباحة (2009–2010)."
+    },
+    "submission": {
+      "path": "teaching/submission/",
+      "title": { "en": "Research Methods: Assignment Submission", "ar": "تسليم واجبات مقرر طرق البحث العلمي" },
+      "link_label": { "en": "Research Methods: submit an assignment", "ar": "تسليم واجبات مقرر طرق البحث العلمي" },
+      "description": {
+        "en": "Assignment submission for the Research Methods course: choose your course and section to open your section's submission form.",
+        "ar": "تسليم واجبات مقرر طرق البحث العلمي: اختاري مقررك وشعبتك ليفتح نموذج التسليم الخاص بشعبتك."
+      },
+      "intro": {
+        "en": "Choose your course, then your section. Each link opens the submission form of one section only, so check the section code and CRN.",
+        "ar": "اختاري مقررك ثم شعبتك. كل رابط يفتح نموذج التسليم الخاص بشعبة واحدة فقط، فتأكدي من رمز الشعبة والرقم المرجعي."
+      },
+      "steps": [
+        { "en": "Click your section below.", "ar": "اضغطي على شعبتك أدناه." },
+        { "en": "Sign in with a Google account when asked (Google requires it for file uploads).", "ar": "سجّلي الدخول بحساب Google عند الطلب، فـ Google تشترطه لرفع الملفات." },
+        { "en": "Choose the assignment number and upload one file (PDF or Word), 10 MB at most.", "ar": "اختاري رقم الواجب، ثم ارفعي ملفًا واحدًا (PDF أو Word) لا يتجاوز 10 ميجابايت." },
+        { "en": "You will receive a confirmation e-mail after your file has been saved and recorded.", "ar": "ستصلك رسالة تأكيد على بريدك الإلكتروني بعد حفظ الملف وتسجيله." }
+      ],
+      "crn_label": { "en": "CRN", "ar": "الرقم المرجعي" },
+      "courses": [
+        { "code": "CYBS-60301", "sections": [
+          { "section": "FC3", "crn": "17208", "url": "https://forms.gle/m5Xf7RR28Dd7SnFo9" },
+          { "section": "CF3", "crn": "17199", "url": "https://forms.gle/qCdPgsLWNuQkPDWj7" }
+        ] },
+        { "code": "CS-1260", "sections": [
+          { "section": "S51", "crn": "14510", "url": "https://forms.gle/X66rP41rV8T2istd6" },
+          { "section": "53S", "crn": "14616", "url": "https://forms.gle/pbMa95Tn9d6C1aXe6" },
+          { "section": "C72", "crn": "14666", "url": "https://forms.gle/ZXriW5P8hPCXWbuC7" },
+          { "section": "52S", "crn": "14610", "url": "https://forms.gle/Wd3SeMKzfYLE7CaP6" }
+        ] }
+      ],
+      "note": {
+        "en": "If you cannot find your section, or no confirmation e-mail arrives within an hour, contact the course instructor.",
+        "ar": "إذا لم تجدي شعبتك أو لم تصلك رسالة التأكيد خلال ساعة، تواصلي مع أستاذ المقرر."
+      }
     }
   },
 
